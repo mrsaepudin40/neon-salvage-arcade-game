@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NEON SALVAGE — a deep-space salvage arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #03030a;
+    color: #f2f6ff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  h1 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 4px;
+    font-weight: 900;
+    color: #22e6ff;
+    text-shadow: 0 0 18px rgba(34, 230, 255, 0.6);
+  }
+  h1 span { color: #ffd23f; }
+  #wrap {
+    border: 2px solid #1b1b45;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 42px rgba(123, 47, 247, 0.35);
+  }
+  canvas {
+    display: block;
+    width: 960px;
+    height: 640px;
+    background: #05050f;
+    cursor: crosshair;
+  }
+  #help {
+    font-size: 13px;
+    color: #8b93b8;
+    text-align: center;
+    line-height: 1.6;
+  }
+  #help b { color: #c8d0ea; }
+</style>
+</head>
+<body>
+  <h1>NEON <span>SALVAGE</span></h1>
+  <div id="wrap"><canvas id="game" width="960" height="640"></canvas></div>
+  <div id="help">
+    <b>ARROWS / WASD</b> move &nbsp;•&nbsp; <b>SPACE</b> dash &nbsp;•&nbsp; <b>P</b> pause &nbsp;•&nbsp; <b>R</b> instant restart<br>
+    Catch the glowing salvage. Dodge the red mines. Chain catches for COMBO ×5. Graze a mine for CLOSE! +25.
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
